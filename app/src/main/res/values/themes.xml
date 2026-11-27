@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.ITQQuickFoxDraw" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/text_stage_accent</item>
+        <item name="colorPrimaryDark">@color/bg_header</item>
+        <item name="colorSecondary">@color/text_source_cyan</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:statusBarColor">@color/bg_header</item>
+    </style>
+
+    <style name="Theme.ITQQuickFoxDraw" parent="Base.Theme.ITQQuickFoxDraw" />
+</resources>

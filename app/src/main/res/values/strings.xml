@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">QuickFox Draw</string>
+    <string name="btn_clean">Limpiar</string>
+    <string name="btn_save">Guardar</string>
+    <string name="cd_undo">Deshacer</string>
+    <string name="cd_redo">Rehacer</string>
+    <string name="cd_color">Elegir color</string>
+    <string name="cd_stroke">Tamaño de pincel</string>
+    <string name="cd_eraser">Borrador</string>
+    <string name="title_choose_color">Elegir color</string>
+    <string name="msg_image_saved">¡Imagen guardada en la galería!</string>
+    <string name="msg_image_save_failed">Error al guardar imagen</string>
+    <string name="title_share_via">Compartir via...</string>
+    <string name="txt_brush_size">Tamaño: %d px</string>
+    <string name="dialog_clear_title">¿Limpiar lienzo?</string>
+    <string name="dialog_clear_message">¿Estás seguro de que deseas borrar todo el dibujo?</string>
+    <string name="btn_cancel">Cancelar</string>
+    <string name="btn_share">Compartir</string>
+    <string name="msg_eraser_enabled">Borrador activado</string>
+    <string name="menu_import_image">Cargar imagen de fondo</string>
+    <string name="menu_bg_white">Lienzo blanco</string>
+    <string name="menu_bg_dark">Lienzo oscuro</string>
+    <string name="msg_image_imported">Imagen cargada como fondo</string>
+    <string name="msg_image_import_failed">Error al cargar imagen</string>
+</resources>
