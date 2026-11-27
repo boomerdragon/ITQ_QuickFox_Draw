@@ -1,124 +1,124 @@
-# 🦊 ITQ QuickFox Draw - Android Drawing & Canvas Application
+# 🦊 ITQ QuickFox Draw - Aplicación de Dibujo y Lienzo para Android
 
-**QuickFox Draw** is a modern, lightweight, feature-rich Android drawing application developed in Java and XML using Material Design 3 guidelines. This project serves as a practical educational reference for students learning Android application development.
-
----
-
-## 📖 Description
-
-QuickFox Draw provides an intuitive freehand drawing surface where users can sketch, draw, erase, customize brush sizes and colors, import background photos for annotation, and save/share their artwork directly to the device gallery.
-
-The application follows best practices in modern Android UI design, including edge-to-edge layout inset handling, localized multi-language support (English and Spanish), and Android Scoped Storage compliant media handling.
+**QuickFox Draw** es una aplicación moderna, ligera y completa para dibujar en Android, desarrollada en Java y XML bajo las pautas de diseño de Material Design 3. Este proyecto sirve como una referencia práctica y educativa para estudiantes que están aprendiendo desarrollo de aplicaciones Android.
 
 ---
 
-## ✨ Features & Functionality
+## 📖 Descripción
 
-1. **🎨 Freehand Drawing Surface**:
-   - Smooth vector path rendering.
-   - **Undo & Redo** history stack to revert or restore brush strokes.
+QuickFox Draw proporciona una superficie intuitiva para dibujo a mano alzada donde los usuarios pueden realizar trazos, dibujar, borrar, personalizar tamaños de pincel y colores, importar fotografías de fondo para realizar anotaciones, y guardar/compartir sus creaciones directamente en la galería del dispositivo.
 
-2. **🖌️ Color & Brush Controls**:
-   - **Custom Color Picker Dialog**: Select any RGB color using an interactive color wheel and square selector.
-   - **Quick Color Swatches**: One-tap access to common colors (Black, Red, Blue, Green, Yellow, Orange, Purple).
-   - **Eraser Mode**: Dedicated eraser tool that toggles brush color to match canvas background.
-   - **Adjustable Brush Thickness**: Dynamic `RangeSlider` with a live pixel size badge (e.g., `Tamaño: 10 px`).
-
-3. **🖼️ Canvas & Background Options**:
-   - Switch between **White Canvas** and **Dark Canvas** modes.
-   - **Import Background Photo**: Pick an image from the photo gallery to sketch or annotate over.
-
-4. **💾 Export & Sharing**:
-   - **Gallery Export**: Saves artwork directly to `Pictures/DrawingApp` using modern `MediaStore` Scoped Storage APIs (compatible with Android 10+ / API 29-34+).
-   - **Instant Share**: Share generated PNG drawings directly to other apps via `Intent.ACTION_SEND`.
-
-5. **🛡️ Safety & Usability**:
-   - **Clear Canvas Protection**: Confirmation `AlertDialog` before clearing the drawing board.
-   - **Status Bar Insets**: Uses `ViewCompat.setOnApplyWindowInsetsListener` to ensure controls are never covered by display notches or system bars.
+La aplicación sigue las mejores prácticas del diseño moderno de interfaz en Android, incluyendo el manejo de márgenes para pantallas borde a borde (edge-to-edge), soporte multilenguaje localizado (español e inglés) y gestión de almacenamiento compatible con Scoped Storage de Android.
 
 ---
 
-## 📦 Libraries & Dependencies
+## ✨ Características y Funcionalidades
 
-| Library | Module / Dependency | Purpose |
+1. **🎨 Superficie de Dibujo a Mano Alzada**:
+   - Renderizado suave de trazos vectoriales.
+   - Pila de historial **Deshacer y Rehacer** (Undo & Redo) para revertir o restaurar los trazos del pincel.
+
+2. **🖌️ Controles de Color y Pincel**:
+   - **Diálogo de Selector de Color Personalizado**: Selecciona cualquier color RGB mediante una rueda de color interactiva y un selector cuadrado.
+   - **Muestrario de Colores Rápido**: Acceso de un solo toque a colores comunes (Negro, Rojo, Azul, Verde, Amarillo, Naranja, Morado).
+   - **Modo Borrador**: Herramienta de borrador dedicada que cambia el color del pincel para que coincida con el fondo del lienzo.
+   - **Grosor de Pincel Ajustable**: `RangeSlider` dinámico con un indicador de tamaño en tiempo real en píxeles (ej. `Tamaño: 10 px`).
+
+3. **🖼️ Opciones de Lienzo y Fondo**:
+   - Cambia entre los modos de **Lienzo Blanco** y **Lienzo Oscuro**.
+   - **Importar Fotografía de Fondo**: Selecciona una imagen de la galería de fotos para realizar bocetos o anotaciones sobre ella.
+
+4. **💾 Exportación y Compartición**:
+   - **Exportación a la Galería**: Guarda el trabajo artístico directamente en `Pictures/DrawingApp` utilizando las APIs modernas de Scoped Storage de `MediaStore` (compatible con Android 10+ / API 29-34+).
+   - **Compartir al Instante**: Comparte los dibujos generados en formato PNG directamente hacia otras aplicaciones mediante `Intent.ACTION_SEND`.
+
+5. **🛡️ Seguridad y Usabilidad**:
+   - **Protección para Limpiar el Lienzo**: Diálogo de confirmación (`AlertDialog`) antes de borrar el lienzo de dibujo.
+   - **Manejo de Insets en la Barra de Estado**: Utiliza `ViewCompat.setOnApplyWindowInsetsListener` para garantizar que los controles nunca queden cubiertos por muescas (notches) o barras del sistema.
+
+---
+
+## 📦 Librerías y Dependencias
+
+| Librería | Módulo / Dependencia | Propósito |
 | :--- | :--- | :--- |
-| **DrawingCanvas** | `com.github.Miihir79:DrawingCanvas:1.1.2` | Core drawing surface view and undo/redo path management. |
-| **ColorPicker** | `com.github.Dhaval2404:ColorPicker:2.3` | Material color picker dialog for custom RGB color selection. |
-| **Material Components** | `com.google.android.material:material:1.14.0` | AppBars, Material Toolbars, RangeSliders, and Dialogs. |
-| **AndroidX Core & Activity**| `androidx.activity:activity-ktx:1.13.0` | Activity Result contracts for photo picking & modern lifecycle APIs. |
+| **DrawingCanvas** | `com.github.Miihir79:DrawingCanvas:1.1.2` | Vista de superficie de dibujo principal y gestión de la traza para deshacer/rehacer. |
+| **ColorPicker** | `com.github.Dhaval2404:ColorPicker:2.3` | Diálogo selector de color Material para la selección de colores RGB personalizados. |
+| **Material Components** | `com.google.android.material:material:1.14.0` | AppBars, Material Toolbars, RangeSliders y Diálogos. |
+| **AndroidX Core & Activity**| `androidx.activity:activity-ktx:1.13.0` | Contratos de Activity Result para la selección de fotos y APIs modernas de ciclo de vida. |
 
 ---
 
-## 🛠️ Project Structure & Key Files
+## 🛠️ Estructura del Proyecto y Archivos Clave
 
 ```
 ITQQuickFoxDraw/
 ├── app/
 │   ├── src/main/
 │   │   ├── java/com/itq/quickfoxdraw/
-│   │   │   └── MainActivity.java           # Main Activity containing logic & event listeners
+│   │   │   └── MainActivity.java           # Activity principal con la lógica y escuchadores de eventos
 │   │   └── res/
 │   │       ├── layout/
-│   │       │   └── activity_main.xml       # App UI layout with MaterialToolbar & Drawing Canvas
+│   │       │   └── activity_main.xml       # Diseño de la interfaz con MaterialToolbar y el Lienzo de Dibujo
 │   │       ├── menu/
-│   │       │   └── main_menu.xml           # Top bar menu (Import photo, Canvas modes)
+│   │       │   └── main_menu.xml           # Menú de la barra superior (Importar foto, Modos de lienzo)
 │   │       ├── drawable/
-│   │       │   ├── bg_circle_button.xml    # Circular button shape with ripple effect
-│   │       │   ├── bg_color_swatch.xml     # Quick color swatch oval background
-│   │       │   └── eraser_icon.xml         # Vector eraser icon
+│   │       │   ├── bg_circle_button.xml    # Forma de botón circular con efecto ripple
+│   │       │   ├── bg_color_swatch.xml     # Fondo ovalado para muestras de color rápido
+│   │       │   └── eraser_icon.xml         # Ícono vectorial del borrador
 │   │       ├── values/
-│   │       │   ├── colors.xml              # ITQ Brand colors palette
-│   │       │   ├── strings.xml             # Default string resources
-│   │       │   └── themes.xml              # Material 3 application theme
+│   │       │   ├── colors.xml              # Paleta de colores de la marca ITQ
+│   │       │   ├── strings.xml             # Recursos de cadenas de texto por defecto
+│   │       │   └── themes.xml              # Tema de la aplicación Material 3
 │   │       └── values-es/
-│   │           └── strings.xml             # Spanish localized strings
-├── build.gradle.kts                        # Root build configuration
-├── settings.gradle.kts                     # Repository & plugin management (JitPack enabled)
-└── README.md                               # Project documentation
+│   │           └── strings.xml             # Cadenas de texto localizadas en español
+├── build.gradle.kts                        # Configuración de compilación raíz
+├── settings.gradle.kts                     # Gestión de repositorios y plugins (JitPack habilitado)
+└── README.md                               # Documentación del proyecto
 ```
 
 ---
 
-## 💻 How to Build and Run
+## 💻 Cómo Compilar y Ejecutar
 
-### Prerequisites
-- **Android Studio** (Ladybug / 2024.2+ recommended).
-- **JDK 11** or higher.
-- **Android SDK** API 34+ installed.
-- Physical device or Emulator running Android 7.0 (API 24) or higher.
+### Requisitos Previos
+- **Android Studio** (se recomienda Ladybug / 2024.2 o superior).
+- **JDK 11** o superior.
+- **Android SDK** API 34+ instalado.
+- Dispositivo físico o Emulador ejecutando Android 7.0 (API 24) o superior.
 
-### Steps to Compile
-1. **Clone or Open Project**:
-   Open Android Studio and select `Open` -> navigate to `ITQQuickFoxDraw`.
+### Pasos para Compilar
+1. **Clonar o Abrir el Proyecto**:
+   Abre Android Studio y selecciona `Open` -> navega hasta la carpeta `ITQQuickFoxDraw`.
 
-2. **Gradle Sync**:
-   Allow Android Studio to sync Gradle dependencies. (Ensure internet access so JitPack can resolve `DrawingCanvas` and `ColorPicker`).
+2. **Sincronización de Gradle**:
+   Permite que Android Studio sincronice las dependencias de Gradle (asegúrate de tener conexión a Internet para que JitPack pueda resolver `DrawingCanvas` y `ColorPicker`).
 
-3. **Build APK**:
-   - In Android Studio: Click `Build` > `Make Project` (or press `Ctrl + F9` / `Cmd + F9`).
-   - Via Command Line:
+3. **Compilar el APK**:
+   - En Android Studio: Haz clic en `Build` > `Make Project` (o presiona `Ctrl + F9` / `Cmd + F9`).
+   - Desde la Línea de Comandos:
      ```bash
      ./gradlew assembleDebug
      ```
-     *(On Windows: `gradlew.bat assembleDebug`)*
+     *(En Windows: `gradlew.bat assembleDebug`)*
 
-4. **Run Application**:
-   Select your connected device or emulator and press **Run** (`Shift + F10`).
+4. **Ejecutar la Aplicación**:
+   Selecciona tu dispositivo conectado o emulador y presiona **Run** (`Shift + F10`).
 
 ---
 
-## 🎓 Educational Key Concepts Demonstrated
+## 🎓 Conceptos Clave Demostrados (Valor Educativo)
 
-For students analyzing this codebase, pay special attention to:
+Para los estudiantes que estén analizando este código fuente, presten especial atención a:
 
 1. **Scoped Storage (`MediaStore`)**:
-   - Look at `saveBitmapToStorage()` in `MainActivity.java`. It uses `ContentValues` and `getContentResolver().insert(MediaStore.Images.Media.EXTERNAL_CONTENT_URI, values)` instead of deprecated file writing, ensuring compliance with Android 10+ storage policies.
+   - Revisa `saveBitmapToStorage()` en `MainActivity.java`. Utiliza `ContentValues` y `getContentResolver().insert(MediaStore.Images.Media.EXTERNAL_CONTENT_URI, values)` en lugar de la escritura directa de archivos (obsoleta), garantizando el cumplimiento de las políticas de almacenamiento a partir de Android 10.
 
-2. **Modern Activity Result API**:
-   - Examine `pickImageLauncher` in `MainActivity.java`. It uses `registerForActivityResult(new ActivityResultContracts.GetContent(), ...)` which replaces legacy `startActivityForResult()` and `onActivityResult()`.
+2. **API Moderna de Activity Result**:
+   - Examina `pickImageLauncher` en `MainActivity.java`. Utiliza `registerForActivityResult(new ActivityResultContracts.GetContent(), ...)` lo cual reemplaza los métodos obsoletos `startActivityForResult()` y `onActivityResult()`.
 
-3. **Window Insets Handling**:
-   - See `ViewCompat.setOnApplyWindowInsetsListener()` in `onCreate()`. This dynamically adjusts padding for device cutouts, camera notches, and navigation bars.
+3. **Manejo de Insets de Ventana (Window Insets)**:
+   - Revisa `ViewCompat.setOnApplyWindowInsetsListener()` dentro de `onCreate()`. Ajusta dinámicamente el relleno (padding) para recortes de pantalla, muescas de cámara y barras de navegación.
 
-4. **Resource Localization**:
-   - Notice how UI text is separated into `res/values/strings.xml` and `res/values-es/strings.xml`, enabling automatic language switching based on device settings.
+4. **Localización de Recursos**:
+   - Observa cómo los textos de la interfaz están separados en `res/values/strings.xml` y `res/values-es/strings.xml`, lo que permite el cambio automático de idioma según la configuración del dispositivo.
